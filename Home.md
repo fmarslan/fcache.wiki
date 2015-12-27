@@ -1,0 +1,1 @@
+class consists of cache and cacheobject
