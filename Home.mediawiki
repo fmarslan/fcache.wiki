@@ -1,3 +1,7 @@
 Cache Manager for JAVA
 
-class consists of cache and cacheobject
+Consists of Cache and CacheObject
+
+Cache Class : Contains only 'put' and 'get' methods, so I don't need to explain.
+
+Cache Object : Defines 'key','value' and dependency. There are two kinds of dependency 'NonExpiredDependency'(default) and TimeDependency. I'll develop dependency like File,DB,Service etc. as in time. If yo want to develop(can use the cache dependency intercafe) and upload here
